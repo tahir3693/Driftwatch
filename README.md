@@ -110,6 +110,7 @@ The development server (`npm run dev`) does not register the service worker, so 
 - Humairah Zafirah (Radiation module)
 - Sunaina Babar (Isolation module)
 - Luis (BMD and strength tracker)
+- Kawtar Nassiri (Gravity module)
 
 See [AI_DISCLOSURE.md](AI_DISCLOSURE.md) for what was made with AI assistance.
 
